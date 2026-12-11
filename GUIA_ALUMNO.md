@@ -233,7 +233,7 @@ Esta tarea **cuenta para nota**: es el entregable del **RA 6**. Se corrige con u
 Se revisa **el último commit dentro de plazo**. Haz un commit por paso: el historial demuestra que el trabajo es tuyo.
 
 > **IA:** la única permitida en el módulo es el cuaderno de NotebookLM del profesor. Si la usas, indícalo en `RESPUESTAS.md`.
-Para conectar con la base de datos, he utilizado la IA de Gemini, ya que he tenido varias dudas de cómo es la estructura  y también he tenido muchos fallos. 
+Para conectar con la base de datos, he utilizado la IA de Gemini, ya que he tenido varias dudas de cómo es la estructura  y también he tenido muchos fallos.  También, la eh utilizado para los errores que he tenido en el segundo paso, porque me daba error.
 
 ## Si te atascas
 
