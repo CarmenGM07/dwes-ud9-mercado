@@ -19,13 +19,23 @@ final class Conexion
 
             // TODO 1.1 · Construye el DSN con los datos de $c:
             //   mysql:host=...;port=...;dbname=...;charset=...
-            $dsn = '';
+
+            $pdo = new PDO(
+            'mysql:host=db;dbname=mercado_gremio;charset=utf8mb4',
+            'dwes', $pass,
+            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]
+);
+            $st = $pdo->prepare('SELECT nombre, precio FROM productos WHERE categoria = ?');
+            $st->execute([$cat]);
+            $filas = $st->fetchAll();
 
             // TODO 1.2 · Crea el objeto PDO con $dsn, usuario y clave, y estas opciones:
             //   - los errores lanzan excepciones        (PDO::ATTR_ERRMODE)
             //   - las filas llegan como array asociativo (PDO::ATTR_DEFAULT_FETCH_MODE)
             //   - sentencias preparadas reales           (PDO::ATTR_EMULATE_PREPARES => false)
             // self::$pdo = new PDO(...);
+            
 
             throw new Pendiente('Paso 1: completa Conexion::obtener() en src/Conexion.php');
         }
